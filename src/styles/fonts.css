@@ -1,0 +1,5 @@
+/* The three typefaces, Latin subset only. The display faces use `block`: a poster line is sized for its own letters,
+   so a substitute face would be shown twice too wide for a moment. Reading text swaps as usual. */
+@font-face { font-family: 'League Gothic'; font-display: block; src: url('@fontsource/league-gothic/files/league-gothic-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Alfa Slab One'; font-display: block; src: url('@fontsource/alfa-slab-one/files/alfa-slab-one-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Rokkitt Variable'; font-display: swap; font-weight: 100 900; src: url('@fontsource-variable/rokkitt/files/rokkitt-latin-wght-normal.woff2') format('woff2'); }

@@ -1,0 +1,74 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* The sheet and its three inks */
+  --paper: #eee5d0; /* newsprint */
+  --raised: #f6f0e1; /* the ticket, inputs */
+  --ink: #161310;
+  --soft: #2f2a23; /* reading text */
+  --muted: #5b5346; /* small text: 6:1 on --paper */
+  --line: #161310;
+  --dark: #161310;
+  --on-dark: #eee5d0;
+  --on-dark-muted: #bdb29a;
+  --danger: #8f1210;
+  --blue: #1b3d8f; /* the blue corner */
+  --on-blue: #eee5d0;
+
+  --accent: #c4211c; /* the red corner */
+  --on-accent: #f4ecda;
+  --accent-ink: #c4211c;
+  --accent-light: #ee6a60;
+
+  /* Printing: pinholes in a big solid, and the tooth of the paper. Both are drawn by the browser from noise. */
+  --ink-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='720'%3E%3Cfilter id='i' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2' seed='7' stitchTiles='stitch' result='f'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.011' numOctaves='3' seed='21' stitchTiles='stitch' result='c'/%3E%3CfeComposite in='f' in2='c' operator='arithmetic' k2='1' k3='.55'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 -3.6'/%3E%3C/filter%3E%3Crect width='720' height='720' filter='url(%23i)'/%3E%3C/svg%3E");
+
+  /* Type */
+  --font-display: 'League Gothic', 'Arial Narrow', sans-serif;
+  --font-slab: 'Alfa Slab One', 'Rockwell', serif;
+  --font-text: 'Rokkitt Variable', 'Rockwell', 'Roboto Slab', Georgia, serif;
+  --font-label: var(--font-text);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1rem, 2.1vw, 2.25rem); /* the sheet's margin */
+  --masthead: 3.5rem;
+  --rule: 6px; /* a heavy brass rule */
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--raised);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: #b9ad93;
+  --bk-line-strong: #6f6656; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: #fdfaf1;
+  --bk-wash: color-mix(in srgb, var(--accent) 9%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--accent);
+  --bk-head-ink: var(--on-accent);
+  --bk-head-line: var(--accent);
+  --bk-summary-bg: var(--paper);
+  --bk-summary-ink: var(--bk-ink);
+  --bk-summary-muted: var(--bk-muted);
+  --bk-summary-line: #a89c82;
+  --bk-veil: rgb(22 19 16 / 0.72);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 400;
+  --bk-title-tracking: 0.005em;
+  --bk-title-case: uppercase;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 700;
+  --bk-label-size: 0.875rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}

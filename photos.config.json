@@ -1,0 +1,9 @@
+{ "photos": [
+  { "name": "fists", "master": "fists", "ratio": "5:6", "width": 1200, "widths": [480, 800, 1200], "position": "south", "alpha": true, "pad": 0 },
+  { "name": "hand", "master": "hand", "ratio": "16:7", "width": 1500, "widths": [480, 900, 1500] },
+  { "name": "pads", "master": "pads", "ratio": "16:9", "width": 2400, "widths": [900, 1600, 2400] },
+  { "name": "wraps", "master": "wraps", "ratio": "4:5", "width": 1300, "widths": [480, 800, 1300] },
+  { "name": "rope", "master": "rope", "ratio": "3:2", "width": 1900, "widths": [640, 1200, 1900] },
+  { "name": "gloves", "master": "gloves", "ratio": "3:5", "width": 1100, "widths": [480, 800, 1100], "position": "north", "alpha": true, "pad": 0 },
+  { "name": "door", "master": "door", "ratio": "4:5", "width": 1500, "widths": [560, 1000, 1500] }
+] }
