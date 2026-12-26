@@ -471,3 +471,11 @@ html { scroll-padding-top: calc(var(--masthead) + 1rem); }
     height: auto;
   }
 }
+
+/* Long business names: src/lib/nameFit.ts marks them on <html>, and each takes the room this header really has. Short names stay as drawn. */
+[data-name] .masthead__name { line-height: 1.1; }
+[data-name='long'] .masthead__name { font-size: 0.9375rem; }
+@media (min-width: 768px) {
+  [data-name] .masthead__name { flex-shrink: 1000; min-width: min-content; white-space: normal; text-wrap: balance; }
+  [data-name='long'] .masthead__name { font-size: 1rem; }
+}
